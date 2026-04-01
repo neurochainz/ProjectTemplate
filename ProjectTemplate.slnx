@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="ProjectTemplate.DataLayer/ProjectTemplate.DataLayer.csproj" Id="acc731df-71bc-478e-9923-632aec754454" />
+  <Project Path="ProjectTemplate.Models/ProjectTemplate.Models.csproj" Id="22c2d355-0724-47ef-ac90-2b0da66c38b7" />
+  <Project Path="ProjectTemplate.Reports/ProjectTemplate.Reports.csproj" Id="d0e2077d-727e-42dd-9fba-9bd7d24548ec" />
+  <Project Path="ProjectTemplate.UI/ProjectTemplate.UI.csproj" Id="9c79ebf2-62ea-4690-8c70-2b492ff77db4" />
+  <Project Path="ProjectTemplate.Update/ProjectTemplate.Update.csproj" Id="84a3da54-0ea6-42f5-b338-f01766b17399" />
+  <Project Path="ProjectTemplate.Utilities/ProjectTemplate.Utilities.csproj" Id="2f3cd599-a072-4af5-861e-80d54f4a92aa" />
+</Solution>
